@@ -1,7 +1,7 @@
 ---
 title: "Berapa Biaya Cor Rumah Per M2 di Jabodetabek?"
 date: "2026-10-30"
-lastmod: "2026-11-04"
+lastmod: "2026-12-03"
 categories:
  - "blog"
 type: "article"
@@ -19,7 +19,7 @@ draft: false
 
 ## Apa Saja yang Mempengaruhi Biaya Cor Rumah Per M2?
 
-Biaya cor rumah per m2 itu nggak cuma soal harga beton, lho. Ada beberapa faktor utama yang perlu Anda perhatikan. Pertama dan terpenting adalah mutu beton. Semakin tinggi mutu beton (misalnya K-300, K-350, atau K-400), harganya juga akan meningkat. Mutu beton ini ditentukan oleh komposisi campuran semen, pasir, kerikil, dan air. Semakin tinggi mutunya, semakin kuat dan tahan lama beton tersebut – yang tentunya berdampak pada harga.
+Biaya cor rumah per m2 itu nggak cuma soal harga beton, lho. Ada beberapa faktor utama yang perlu Anda perhatikan. Pertama dan terpenting adalah mutu beton. Semakin tinggi mutu beton (misalnya K-300, K-350, atau K-400), harganya juga akan meningkat. Mutu beton ini ditentukan oleh komposisi campuran semen, pasir, kerikil, dan air, dan pemilihan [ukuran batu split](/blog/ukuran-batu-split-untuk-cor-rumah/) yang tepat juga sangat berpengaruh. Semakin tinggi mutunya, semakin kuat dan tahan lama beton tersebut – yang tentunya berdampak pada harga.
 
 Selain mutu, ketebalan cor juga berperan penting. Ketebalan cor disesuaikan dengan kebutuhan struktural bangunan. Pondasi biasanya membutuhkan cor yang lebih tebal daripada lantai, misalnya. Semakin tebal cor yang diperlukan, semakin banyak material yang dipakai dan semakin besar biayanya.
 

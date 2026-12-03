@@ -1,7 +1,7 @@
 ---
 title: "Biaya Cor Dak 4x4: Estimasi 2026 dan Tips Penghematan"
 date: "2026-10-13"
-lastmod: "2026-10-13"
+lastmod: "2026-12-03"
 categories:
  - "blog"
 type: "article"
@@ -21,7 +21,7 @@ Perencanaan anggaran untuk proyek cor dak seringkali membingungkan. Bukan hanya 
 
 ## Estimasi Biaya Cor Dak 4x4 Meter Persegi
 
-Ukuran dak 4x4 meter memang banyak dipilih karena kepraktisannya. Mari kita bedah estimasi biaya yang dibutuhkan. Perlu diingat, harga ini bersifat fluktuatif dan bisa berubah sewaktu-waktu. Untuk mendapatkan penawaran paling akurat yang sesuai dengan kebutuhan proyek Anda di (not detected), jangan ragu untuk menghubungi Kami ya!
+Ukuran dak 4x4 meter memang banyak dipilih karena kepraktisannya. Mari kita bedah estimasi biaya yang dibutuhkan. Perlu diingat, harga ini bersifat fluktuatif dan bisa berubah sewaktu-waktu. Untuk mendapatkan penawaran paling akurat yang sesuai dengan kebutuhan proyek Anda di (not detected), jangan ragu untuk menghubungi Kami ya! atau pelajari lebih lanjut [perbandingan metode cor dak](/blog/perbandingan-cor-dak/).
 
 Secara garis besar, biaya cor dak 4x4 meter di tahun 2026 diperkirakan berkisar antara Rp 18.000.000 hingga Rp 30.000.000. Angka ini mencakup biaya material dan upah tenaga kerja. Detailnya akan sangat bergantung pada beberapa faktor krusial yang akan kita bahas lebih lanjut.
 
