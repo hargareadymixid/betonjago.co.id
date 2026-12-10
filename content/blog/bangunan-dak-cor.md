@@ -1,7 +1,7 @@
 ---
 title: "Bangunan Dak Cor: Panduan Lengkap Material, Proses, dan Biaya di 2026"
 date: "2026-10-12"
-lastmod: "2026-11-25"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "article"
@@ -21,7 +21,7 @@ Dak cor, atau lantai beton, adalah pilar penting dalam struktur bangunan. Ia ber
 
 Kualitas material sangat menentukan kekuatan dan umur panjang dak cor Anda. Bahan-bahan utama yang digunakan meliputi semen, agregat (pasir dan kerikil), air, dan tentu saja, tulangan baja. Semen berperan sebagai perekat utama, sementara agregat memberikan kekuatan dan massa pada beton. Gunakan air bersih bebas kontaminan yang dapat mengganggu proses pengerasan beton.
 
-Tulangan baja krusial dalam menahan tarikan yang terjadi pada beton. Diameter dan jumlah tulangan haruslah disesuaikan dengan perhitungan beban dan desain struktur. Pada umumnya, untuk konstruksi rumah tinggal di 2026, mutu beton yang direkomendasikan berkisar antara K-250 hingga K-300. Rasio campuran beton yang umum digunakan adalah 1:2:3 (semen:pasir:kerikil), namun ini bisa disesuaikan dengan kebutuhan spesifik proyek dan rekomendasi ahli.
+Tulangan baja krusial dalam menahan tarikan yang terjadi pada beton. Diameter dan jumlah tulangan haruslah disesuaikan dengan perhitungan beban dan desain struktur. Pada umumnya, untuk konstruksi rumah tinggal di 2026, mutu beton yang direkomendasikan berkisar antara K-250 hingga K-300, dan untuk memastikan kekuatan yang optimal, penting untuk memahami [ukuran cor dak yang tepat](/blog/ukuran-cor-dak/). Rasio campuran beton yang umum digunakan adalah 1:2:3 (semen:pasir:kerikil), namun ini bisa disesuaikan dengan kebutuhan spesifik proyek dan rekomendasi ahli.
 
 ![Pekerja sedang melakukan pengecoran dak beton dengan concrete pump](/images/blog/bangunan-dak-cor.jpg)
 
